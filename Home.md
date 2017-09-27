@@ -7,7 +7,6 @@ Após baixar estas alterações é necessário realizar os seguinte comandos:
 npm uninstall -g angular-cli
 npm cache clean
 npm install -g @angular/cli@latest
-
 ```
 // rodar o comandos abaixo na pasta do client
 
